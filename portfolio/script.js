@@ -29,6 +29,32 @@
       linkText: "Launch Live Interactive Website 🚀"
     },
 
+    culttra: {
+      tag: "Creative Development · Brand & Web Experience",
+      title: "Culttra — Handcrafted Traditional Cookware",
+      tagline: "“Thrown by hand. Fired by tradition. Sourced from tradition, served with care.”",
+      image: "assets/projects/culttra-video-cover.jpg",
+      role: "UI/UX Designer & Creative Developer",
+      duration: "2026",
+      tools: "Astro, WebGL Canvas, Custom CSS, JavaScript",
+      overview: "Culttra is an immersive digital storytelling and product showcase for authentic South Indian earthenware, pure red clay cookware, traditional bronze pans, and cast iron kadai—hand-thrown in Edappal, Kerala by generations of village potters.",
+      problem: "Traditional artisanal cookware is often presented in generic e-commerce grids that fail to communicate the heritage, kiln-firing craft, and tactile honesty of riverbed clay.",
+      solution: "Built an editorial, scroll-driven web experience anchored by a full-viewport WebGL canvas, custom preloader, interactive launch film overlay, and dedicated sections highlighting natural heat retention, smart flip seasoning, and the Master Craftsman Collection.",
+      steps: [
+        "1. Immersive Preloader & Canvas Stage: Full-bleed WebGL canvas and tactile dark-terracotta palette (#261710) setting an earthy, luxury tone.",
+        "2. Editorial Storytelling: Structured hero narrative introducing Edappal village artisans and pure riverbed clay craftsmanship.",
+        "3. Interactive Video Overlay: Custom launch film player with custom cursor controls and seamless mute/close transitions.",
+        "4. Product & Material Showcase: Highlights Clay Handi, Bronze Urli, and Cast Iron Kadai alongside sustainability and kiln-firing metrics."
+      ],
+      gallery: [
+        { src: "assets/projects/culttra-banner.webp", caption: "Artisanal Craft — Hand-Thrown Riverbed Clay on the Potter's Wheel" },
+        { src: "assets/projects/culttra-craft-detail.webp", caption: "Heirloom Form Study — Stacked Terracotta Plates & Earthenware" },
+        { src: "assets/projects/culttra-material.webp", caption: "Culinary Storytelling — Natural Clay Texture & South Indian Spices" }
+      ],
+      link: "https://culttra-clone.vercel.app/",
+      linkText: "Launch Live Website ↗"
+    },
+
     nanora: {
       tag: "UI/UX Case Study · Concept Project",
       title: "Nanora — Childcare & Early Learning Marketplace",
